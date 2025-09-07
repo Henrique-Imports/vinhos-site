@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Henrique Imports - Vinhos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <img src="imagens/header-vinhos.jpg" alt="Cabeçalho com diversos vinhos" />
+      <h1 class="titulo-site">Henrique Imports</h1>
+    </div>
+    <nav class="menu">
+      <button onclick="scrollToSection('vinhos')">Vinhos</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Vinhos -->
+    <section class="carrossel-wrapper" id="vinhos">
+      <h2 class="titulo-secao">Vinhos</h2>
+      <div class="carrossel">
+        <div class="slides">
+
+          <div class="slide-item">
+            <div class="vinho-box">
+              <img src="imagens/vinho1.jpeg" alt="Vinho La Mora">
+              <h1 class="titulo-secao">Vinho La Mora</h1>
+              <p>R$ 116,35</p>
+	      <a 
+            href="https://wa.me/5547988697399?text=Olá,%20tenho%20interesse%20no%20Vinho%20La%20Mora" 
+            target="_blank" 
+            class="botao-comprar"
+          >
+            Comprar
+          </a>
+            </div>
+            <div class="vinho-box">
+              <img src="imagens/vinho2.jpeg" alt="Vinho La Plata">
+              <h1 class="titulo-secao">Vinho La Plata</h1>
+              <p>R$ 89,90</p>
+		<a 
+            href="https://wa.me/5547988697399?text=Olá,%20tenho%20interesse%20no%20Vinho%20La%20Plata" 
+            target="_blank" 
+            class="botao-comprar"
+          >
+            Comprar
+          </a>
+            </div>
+          </div>
+
+          <div class="slide-item">
+            <div class="vinho-box">
+              <img src="imagens/vinho3.jpeg" alt="Estancia Mendoza">
+              <h1 class="titulo-secao">Estancia Mendoza</h1>
+              <p>R$ 69,90</p>
+	<a 
+            href="https://wa.me/5547988697399?text=Olá,%20tenho%20interesse%20no%20Vinho%20Estancia%20Mendoza" 
+            target="_blank" 
+            class="botao-comprar"
+          >
+            Comprar
+          </a>
+            </div>
+            <div class="vinho-box">
+              <img src="imagens/vinho4.jpeg" alt="Paine Rosé">
+              <h1 class="titulo-secao">Paine Rosé</h1>
+              <p>R$ 35,18</p>
+	      <a 
+            href="https://wa.me/5547988697399?text=Olá,%20tenho%20interesse%20no%20Vinho%20Paine%20Rosé" 
+            target="_blank" 
+            class="botao-comprar"
+          >
+            Comprar
+          </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+
+</body>
+</html>
